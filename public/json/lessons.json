@@ -2,17 +2,41 @@
     {
         "id": 1,
         "title": "Bài 1: Kiểm tra số chẵn lẻ",
-        "level": "Dễ",
+        "level": "Cơ bản",
         "description": "Hãy viết thuật toán kiểm tra số nguyên chẵn hay lẻ.",
         "language": "C#",
-        "code": "int n = int.Parse(Console.ReadLine());\nConsole.WriteLine(n % 2 == 0 ? \"Chẵn\" : \"Lẻ\");"
+        "file": "lessons/csharp/1.cs"
     },
     {
         "id": 2,
         "title": "Bài 2: Tính tổng từ 1 đến n",
-        "level": "Dễ",
+        "level": "Cơ bản",
         "description": "Hãy viết thuật toán tính tổng các số nguyên từ 1 đến n.",
         "language": "C#",
-        "code": "int n = int.Parse(Console.ReadLine());\nint sum = 0;\nfor (int i = 1; i <= n; i++)\n{\n    sum += i;\n}\nConsole.WriteLine(sum);"
+        "file": "lessons/csharp/2.cs"
+    },
+    {
+        "id": 3,
+        "title": "Bài 3: Tính giai thừa",
+        "description": "Nhập số nguyên n. Tính giai thừa của n (n!).",
+        "language": "C#",
+        "level": "Cơ bản",
+        "file": "lessons/csharp/3.cs"
+    },
+    {
+        "id": 4,
+        "title": "Bài 4: Kiểm tra số nguyên tố",
+        "description": "Nhập số nguyên n. Kiểm tra n có phải số nguyên tố hay không.",
+        "language": "C#",
+        "level": "Cơ bản",
+        "file": "lessons/csharp/4.cs"
+    },
+    {
+        "id": 5,
+        "title": "Bài 5: Đảo ngược số",
+        "description": "Nhập số nguyên n. Đảo ngược thứ tự các chữ số của n.",
+        "language": "C#",
+        "level": "Cơ bản",
+        "file": "lessons/csharp/5.cs"
     }
 ]
