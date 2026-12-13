@@ -99,7 +99,7 @@
         const grid = document.querySelector("#lesson-grid");
 
         try {
-          const response = await fetch("./json/lessons.json");
+          const response = await fetch("public/json/lessons.json");
 
           if (!response.ok) {
             throw new Error("Không thể tải danh sách bài tập.");
