@@ -15,17 +15,6 @@
     ></script>
 
     <style>
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background: #f5f5f5;
-        color: #222;
-      }
-
       .container {
         max-width: 1200px;
         margin: 0 auto;
@@ -110,7 +99,7 @@
         const grid = document.querySelector("#lesson-grid");
 
         try {
-          const response = await fetch("./data/lessons.json");
+          const response = await fetch("./json/lessons.json");
 
           if (!response.ok) {
             throw new Error("Không thể tải danh sách bài tập.");
