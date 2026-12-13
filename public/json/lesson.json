@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "title": "Bài 1: Kiểm tra số chẵn lẻ",
+        "description": "Hãy viết thuật toán kiểm tra số nguyên chẵn hay lẻ.",
+        "language": "C#",
+        "code": "int n = int.Parse(Console.ReadLine());\nConsole.WriteLine(n % 2 == 0 ? \"Chẵn\" : \"Lẻ\");"
+    },
+    {
+        "id": 2,
+        "title": "Bài 2: Tính tổng từ 1 đến n",
+        "description": "Hãy viết thuật toán tính tổng các số nguyên từ 1 đến n.",
+        "language": "C#",
+        "code": "int n = int.Parse(Console.ReadLine());\nint sum = 0;\nfor (int i = 1; i <= n; i++)\n{\n    sum += i;\n}\nConsole.WriteLine(sum);"
+    }
+]
